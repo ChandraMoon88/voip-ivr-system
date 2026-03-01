@@ -1,0 +1,53 @@
+﻿# System files
+.motd_shown
+.sudo_as_admin_successful
+.bash_history
+.python_history
+.wget-hsts
+
+# Cache
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+pjsip-venv/
+
+# VS Code
+.vscode-remote-containers/
+.vscode/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+*.log
+test*.py
+
+# Build artifacts
+*.a
+*.la
+*.lo
+*.o
+*.so
+config.status
+config.log
+autom4te.cache/
+
+# Large source directories (download separately)
+pjproject-2.14/
+swig-4.0.2/
+pjproject/
+pjproject-install/

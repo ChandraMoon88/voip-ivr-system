@@ -1,0 +1,2 @@
+# Add this to your ~/.bashrc in Ubuntu to make pjsua2 work permanently
+export LD_LIBRARY_PATH=/mnt/c/Users/chand/Downloads/chandra88/pjproject-install/lib:/mnt/c/Users/chand/Downloads/chandra88/pjproject/pjsip/lib:$LD_LIBRARY_PATH

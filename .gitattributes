@@ -1,0 +1,10 @@
+"*.tar.gz"  
+"pjproject/** filter=lfs diff=lfs merge=lfs -text"  
+"pjproject-2.14/** filter=lfs diff=lfs merge=lfs -text"  
+"swig-4.0.2/** filter=lfs diff=lfs merge=lfs -text"  
+".nvm/** filter=lfs diff=lfs merge=lfs -text"  
+".cache/** filter=lfs diff=lfs merge=lfs -text" 
+*.gguf filter=lfs diff=lfs merge=lfs -text
+*.db filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,26 @@
+# Medical IVR System - Requirements
+# Linux/WSL2 Compatible
+
+# Core SIP Communication
+python-pjsua2>=1.1.0
+
+# Audio Processing
+pyaudio>=0.2.13
+pydub>=0.25.1
+
+# Speech-to-Text (Offline - Vosk)
+vosk>=0.3.45
+
+# Text-to-Speech
+gTTS>=2.3.0
+pyttsx3>=2.90
+
+# Text Processing
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+rapidfuzz>=3.0.0
+
+# Utilities
+requests>=2.31.0
+python-dotenv>=1.0.0
+pandas>=2.0.0

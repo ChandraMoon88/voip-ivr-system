@@ -1,0 +1,46 @@
+sudo apt update
+sudo apt install -y build-essential python3-dev python3-pip \
+    libasound2-dev libssl-dev libopus-dev \
+    libv4l-dev libavformat-dev libavcodec-dev libswscale-dev \
+    libsrtp2-dev uuid-dev
+cd ~
+wget https://github.com/pjsip/pjproject/archive/refs/tags/2.14.tar.gz
+tar -xvf 2.14.tar.gz
+sudo apt install swig python3-dev
+cd pjproject-2.14
+./configure --enable-shared --with-python=/usr/bin/python3
+make dep
+make
+sudo make install
+sudo ldconfig
+cd pjsip-apps/src/swig/python
+cd ~
+wget https://github.com/swig/swig/archive/refs/tags/v4.0.2.tar.gz
+tar -xvf v4.0.2.tar.gz
+cd swig-4.0.2
+sudo apt install libpcre3-dev
+sudo apt install bison flex
+cd ~/swig-4.0.2
+./autogen.sh
+./configure
+make
+sudo make install
+ls /usr/local/bin/swig
+echo $PATH
+hash -r
+swig -version
+/usr/local/bin/swig -version
+export PATH=/usr/local/bin:$PATH
+cd ~/pjproject-2.14/pjsip-apps/src/swig/python
+rm -f pjsua2_wrap.cpp _pjsua2.so
+make
+ls build
+ls build/lib*
+python3 -m venv ~/pjsip-venv
+sudo apt install python3-full python3-venv
+source ~/pjsip-venv/bin/activate
+cd ~/pjproject-2.14/pjsip-apps/src/swig/python
+pip install .
+python
+import pjsua2
+print("PJSUA2 loaded successfully")
